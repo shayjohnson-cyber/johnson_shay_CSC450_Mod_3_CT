@@ -1,0 +1,52 @@
+# ==========================================================
+# .gitignore for CSC450 C++ projects (Eclipse CDT)
+# Works on both Linux (GCC) and Windows (MinGW GCC)
+# ==========================================================
+
+# ---- Build output (regenerated on every build) ----
+Debug/
+Release/
+build/
+
+# Object files and dependency files
+*.o
+*.obj
+*.d
+
+# Executables and libraries
+*.exe
+*.out
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# ---- Eclipse ----
+# Workspace metadata (only matters if the repo is the whole workspace)
+.metadata/
+
+# Machine-specific compiler discovery paths (differ between Linux and Windows)
+.settings/language.settings.xml
+
+# Run/debug launch configurations (machine-specific)
+*.launch
+
+# NOTE: .project and .cproject are intentionally NOT ignored.
+# They let Eclipse import the project and keep your compiler flags.
+
+# ---- Crash dumps and debugger files ----
+core
+core.*
+*.dmp
+*.stackdump
+
+# ---- Editors ----
+.vscode/
+*.swp
+*~
+
+# ---- Operating system files ----
+.DS_Store
+Thumbs.db
+desktop.ini
